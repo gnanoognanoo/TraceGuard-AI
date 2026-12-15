@@ -1,0 +1,25 @@
+<ossec_config>
+  <global>
+    <jsonout_output>yes</jsonout_output>
+    <alerts_log>yes</alerts_log>
+    <logall>no</logall>
+    <logall_json>no</logall_json>
+    <email_notification>no</email_notification>
+  </global>
+  <alerts><log_alert_level>3</log_alert_level></alerts>
+  <active-response><disabled>yes</disabled></active-response>
+  <auth><disabled>yes</disabled></auth>
+  <rootcheck><disabled>yes</disabled></rootcheck>
+  <syscheck><disabled>yes</disabled></syscheck>
+  <sca><enabled>no</enabled></sca>
+  <wodle name="syscollector"><disabled>yes</disabled></wodle>
+  <vulnerability-detection><enabled>no</enabled></vulnerability-detection>
+  <localfile>
+    <log_format>json</log_format>
+    <location>/var/ossec/logs/traceguard.json</location>
+  </localfile>
+  <ruleset>
+    <decoder_dir>ruleset/decoders</decoder_dir>
+    <rule_include>etc/rules/traceguard.xml</rule_include>
+  </ruleset>
+</ossec_config>

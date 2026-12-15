@@ -1,0 +1,38 @@
+{
+  "domain": "enterprise-attack",
+  "version": "20.1",
+  "revision": 1,
+  "source": "https://attack.mitre.org/resources/versions/",
+  "techniques": [
+    {
+      "id": "T1110",
+      "name": "Brute Force",
+      "version": "2.8",
+      "tactics": [
+        "Credential Access"
+      ],
+      "url": "https://attack.mitre.org/techniques/T1110/"
+    },
+    {
+      "id": "T1110.001",
+      "name": "Password Guessing",
+      "version": "1.7",
+      "tactics": [
+        "Credential Access"
+      ],
+      "url": "https://attack.mitre.org/techniques/T1110/001/"
+    },
+    {
+      "id": "T1078",
+      "name": "Valid Accounts",
+      "version": "3.0",
+      "tactics": [
+        "Stealth",
+        "Persistence",
+        "Privilege Escalation",
+        "Initial Access"
+      ],
+      "url": "https://attack.mitre.org/techniques/T1078/"
+    }
+  ]
+}

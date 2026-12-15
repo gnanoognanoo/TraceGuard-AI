@@ -1,0 +1,7 @@
+<group name="traceguard_lab,">
+  <rule id="100150" level="3">
+    <decoded_as>json</decoded_as>
+    <field name="traceguard_probe">^heartbeat$</field>
+    <description>Training heartbeat accepted</description>
+  </rule>
+</group>
